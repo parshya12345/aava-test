@@ -15,7 +15,7 @@ jobs:
         uses: parshya12345/aava-github-action@main
  
         with:
-          workflow-id: "701"
+          workflow-id: "236"
           inputs: |
             {
               "brd":"Testing GitHub Action"
